@@ -23,7 +23,7 @@
 <h2>البيانات التي يستخدمها التطبيق</h2>
 <ul>
   <li><b>بيانات الدخول:</b> رمز المحل، واسم المستخدم، وكلمة السر، وهي نفس حسابك في برنامج المحل. لا تُرسل كلمة السر ولا اسم المستخدم كما هما: يحوّلهما التطبيق على الهاتف نفسه إلى رموز مشفّرة لا يمكن إرجاعها، وهذه الرموز فقط تُستخدم للتحقق من هويتك.</li>
-  <li><b>بيانات المحل:</b> ملخصات المبيعات والأرباح والصندوق والذهب لآخر 31 يوماً، كما يرسلها برنامج المحل، مع أسماء المستخدمين المسموح لهم بالدخول من الهاتف وأدوارهم. يعرضها التطبيق لك فقط ولا يعدّل أي شيء في المحل.</li>
+  <li><b>بيانات المحل:</b> ملخصات المبيعات والأرباح والصندوق والذهب، وتفاصيل فواتير البيع والشراء والمصاريف لآخر 31 يوماً كما سُجّلت في برنامج المحل، ومنها اسم الزبون في فاتورة البيع، واسم المورد في فاتورة الشراء، وملاحظات المصاريف. ومعها أسماء المستخدمين المسموح لهم بالدخول من الهاتف وأدوارهم. يعرضها التطبيق لك فقط ولا يعدّل أي شيء في المحل.</li>
   <li><b>طلب المزامنة:</b> عند الضغط على «مزامنة» يرسل التطبيق طلباً فيه الوقت ومعرّف حساب الدخول (رقم لا يحتوي اسمك)، حتى يعرف برنامج المحل من طلب التحديث.</li>
 </ul>
 <p>لا يطلب التطبيق أي صلاحية غير الاتصال بالإنترنت. لا يصل إلى موقعك، ولا جهات الاتصال، ولا الصور، ولا الملفات، ولا الكاميرا، ولا أي معرّف إعلاني، ولا يحتوي على إعلانات أو أدوات تتبع أو تحليلات.</p>
@@ -40,7 +40,7 @@
 
 <h2>مدة الاحتفاظ بالبيانات</h2>
 <ul>
-  <li>تبقى ملخصات المحل في Firebase ما دام المحل يستخدم ربط الهاتف. ملخص اليوم يُستبدل بالأحدث عند كل مزامنة، وتُحذف ملخصات الأيام الأقدم من 31 يوماً تلقائياً.</li>
+  <li>تبقى بيانات المحل في Firebase ما دام المحل يستخدم ربط الهاتف. ملخص اليوم يُستبدل بالأحدث عند كل مزامنة، وتُحذف بيانات الأيام الأقدم من 31 يوماً تلقائياً، ومعها تفاصيل فواتيرها.</li>
   <li>على الهاتف تبقى بيانات الدخول حتى تسجّل الخروج أو تحذف التطبيق.</li>
 </ul>
 
@@ -68,7 +68,7 @@
 <h2>Data the app uses</h2>
 <ul>
   <li><b>Sign-in data:</b> shop code, username and password (the same account as in the shop software). The password and username are not sent as typed: the app turns them, on the phone, into one-way encrypted values, and only those are used to verify your identity.</li>
-  <li><b>Shop data:</b> summaries of sales, profit, cash and gold for the last 31 days, as sent by the shop software, together with the usernames and roles of the users allowed to sign in from a phone. The app only displays them and never changes anything in the shop.</li>
+  <li><b>Shop data:</b> summaries of sales, profit, cash and gold, and the details of sales invoices, purchase invoices and expenses for the last 31 days as recorded in the shop software, including the customer name on a sales invoice, the supplier name on a purchase invoice and expense notes; together with the usernames and roles of the users allowed to sign in from a phone. The app only displays them and never changes anything in the shop.</li>
   <li><b>Sync request:</b> when you tap «Sync», the app sends a request with the time and your sign-in account ID (a number that does not contain your name), so the shop software knows who asked.</li>
 </ul>
 <p>The app asks for no permission other than internet access. It does not access location, contacts, photos, files, the camera or advertising IDs, and contains no ads, trackers or analytics.</p>
@@ -82,7 +82,7 @@
 <p>We do not sell or share your data with third parties. Google Firebase is used only for sign-in and data transfer; Google may log technical data such as IP addresses for security and service operation, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 <h2>Data retention</h2>
 <ul>
-  <li>Shop summaries stay in Firebase for as long as the shop uses the phone link. Today's summary is replaced on every sync, and daily summaries older than 31 days are deleted automatically.</li>
+  <li>Shop data stays in Firebase for as long as the shop uses the phone link. Today's summary is replaced on every sync, and daily data older than 31 days, with its invoice details, is deleted automatically.</li>
   <li>On the phone, sign-in data stays until you sign out or uninstall the app.</li>
 </ul>
 <h2>Deletion</h2>
